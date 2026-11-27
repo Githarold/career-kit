@@ -76,6 +76,11 @@ bash scripts/setup.sh
 
 ---
 
+## 함께 쓰면 좋은 자매 템플릿: 개인 포트폴리오 웹사이트
+- **[portfolio-kit](https://github.com/Githarold/portfolio-kit)** — 이 워크스페이스에서 만든 `profile/master_profile.md`와 이력서 PDF를 그대로 활용해 5분 만에 미니멀 개인 웹사이트(`yourdomain.me`)와 무료 커스텀 이메일(`hi@yourdomain.me`)까지 띄울 수 있는 템플릿입니다 (Porkbun 도메인 구매 + Cloudflare Pages 배포 가이드 포함).
+
+---
+
 ## 라이선스 및 출처
 - Resume 템플릿: [Awesome-CV](https://github.com/posquit0/Awesome-CV) (CC BY-SA 4.0)
 - 공고 스캐너/사실검증 도구(`tools/career-ops/`): [career-ops-hq/career-ops](https://github.com/career-ops-hq/career-ops) (MIT License)
