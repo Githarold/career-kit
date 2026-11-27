@@ -1,0 +1,61 @@
+%!TEX TS-program = xelatex
+%!TEX encoding = UTF-8 Unicode
+% Awesome CV LaTeX Template for CV/Resume
+% Based on https://github.com/posquit0/Awesome-CV (CC BY-SA 4.0)
+
+%-------------------------------------------------------------------------------
+% CONFIGURATIONS
+%-------------------------------------------------------------------------------
+\documentclass[11pt, a4paper]{awesome-cv}
+
+% Configure page margins with geometry
+\geometry{left=1.4cm, top=.8cm, right=1.4cm, bottom=1.6cm, footskip=.5cm}
+
+% Specify the location of the included fonts
+\fontdir[fonts/]
+
+% Color for highlights
+% Awesome Colors: awesome-emerald, awesome-skyblue, awesome-red, awesome-pink,
+%                 awesome-orange, awesome-nephritis, awesome-concrete, awesome-darknight
+\colorlet{awesome}{awesome-nephritis}
+
+% Set false if you don't want to highlight section with awesome color
+\setbool{acvSectionColorHighlight}{true}
+
+% Social information separator
+\renewcommand{\acvHeaderSocialSep}{\quad\textbar\quad}
+
+
+%-------------------------------------------------------------------------------
+% PERSONAL INFORMATION
+% Replace the placeholders below (or run /onboard in Claude Code)
+%-------------------------------------------------------------------------------
+\name{First}{Last}
+% \position{Software Engineer{\enskip\cdotp\enskip}AI Systems}
+
+\mobile{(+82) 10-0000-0000}
+\email{you@example.com}
+\linkedin{your-linkedin}
+\github{your-github}
+% \homepage{your-site.dev}
+
+
+%-------------------------------------------------------------------------------
+\begin{document}
+
+% Print the header with personal information (C: center, L: left, R: right)
+\makecvheader[C]
+
+%-------------------------------------------------------------------------------
+% CV/RESUME CONTENT
+%-------------------------------------------------------------------------------
+% Uncomment the line below to enable a 2-3 line career summary
+% \input{resume/summary.tex}
+\input{resume/experience.tex}
+\input{resume/projects.tex}
+\input{resume/skills.tex}
+\input{resume/education.tex}
+\input{resume/awards.tex}
+
+%-------------------------------------------------------------------------------
+\end{document}

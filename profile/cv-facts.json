@@ -1,0 +1,9 @@
+{
+  "allow_metrics": [],
+  "allow_facts": [],
+  "forbidden_phrases": [
+    "built from scratch",
+    "Fortune 500"
+  ],
+  "warn_phrases": []
+}

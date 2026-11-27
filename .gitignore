@@ -1,0 +1,22 @@
+# Personal reference files & generated outputs (do not commit to public repos)
+references/*
+!references/.gitkeep
+applications/*/out/
+applications/*/resume/
+resume/out/
+opportunities/*.md
+scan/data/*
+!scan/data/.gitkeep
+
+# Node dependencies
+tools/career-ops/node_modules/
+
+# OS & editor junk
+.DS_Store
+Thumbs.db
+*.aux
+*.log
+*.fls
+*.fdb_latexmk
+*.xdv
+*.synctex.gz

@@ -1,0 +1,34 @@
+# career-ops 공고 스캐너 설정 (tools/career-ops)
+# 실행: scripts/scan.sh --dry-run (미리보기) 또는 scripts/scan.sh (저장)
+# 본인 희망 직무 키워드, 지역, 관심 회사만 맞게 수정하세요.
+
+title_filter:
+  positive:
+    - "Engineer"
+    - "Developer"
+    - "AI"
+    - "ML"
+    - "Data"
+    - "Solutions"
+    - "Product"
+  negative:
+    - "Recruiter"
+    - "Sales Representative"
+    - "Account Executive"
+    - "Customer Success"
+    - "Legal"
+    - "Finance"
+
+location_filter:
+  allow: ["Seoul", "Korea", "South Korea", "Remote"]
+
+# 아래는 예시 회사 목록입니다. enabled: true/false로 켜고 끄거나 본인 타겟 회사를 추가하세요.
+# 지원 ATS: Ashby, Greenhouse, Lever, Workable, Recruitee 등 (tools/career-ops/providers/ 참고)
+tracked_companies:
+  - {name: OpenAI,     careers_url: "https://jobs.ashbyhq.com/openai",             max_response_mb: 64, enabled: true}
+  - {name: Anthropic,  careers_url: "https://job-boards.greenhouse.io/anthropic",  api: "https://boards-api.greenhouse.io/v1/boards/anthropic/jobs", enabled: true}
+  - {name: Notion,     careers_url: "https://jobs.ashbyhq.com/notion",             enabled: true}
+  - {name: Databricks, careers_url: "https://job-boards.greenhouse.io/databricks", enabled: true}
+  - {name: Datadog,    careers_url: "https://job-boards.greenhouse.io/datadog",    enabled: true}
+  - {name: Palantir,   careers_url: "https://jobs.lever.co/palantir",              enabled: false}
+  - {name: Coupang,    careers_url: "https://job-boards.greenhouse.io/coupang",    max_response_mb: 64, enabled: false}
